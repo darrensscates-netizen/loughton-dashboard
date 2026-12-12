@@ -9,7 +9,7 @@ to Shenfield, and a rain radar with the local temperature.
 There is no server, no build step, no framework and no API keys. The whole
 dashboard is one file: index.html. Open it in a browser and it runs.
 
-Current version: V29 (see the small version label at the bottom-right of the
+Current version: V30 (see the small version label at the bottom-right of the
 screen, the <title>, and the "dashboard-version" meta tag in the file).
 
 
@@ -19,7 +19,9 @@ screen, the <title>, and the "dashboard-version" meta tag in the file).
 
 A single page with four panes:
   - TUBE STATUS      Service status for chosen London Underground / Elizabeth
-                     lines.
+                     lines. When a line is not running a good service, TfL's
+                     own text description of the problem is shown in grey
+                     under it (up to two lines, shortened if longer).
   - LOUGHTON WESTBOUND  Next westbound Central line trains from Loughton.
   - STRATFORD > SHENFIELD  Live Elizabeth line departures from Stratford to
                      Shenfield (via Romford), with minutes until each train
