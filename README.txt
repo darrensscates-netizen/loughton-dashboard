@@ -9,7 +9,7 @@ to Shenfield, and a rain radar with the local temperature.
 There is no server, no build step, no framework and no API keys. The whole
 dashboard is one file: index.html. Open it in a browser and it runs.
 
-Current version: V30 (see the small version label at the bottom-right of the
+Current version: V31 (see the small version label at the bottom-right of the
 screen, the <title>, and the "dashboard-version" meta tag in the file).
 
 
@@ -141,7 +141,7 @@ Troubleshooting the tablet
   - Screen goes to sleep: check Stay Awake, and that the tablet is charging.
   - Page stuck or blank: reload the page, or set Fully Kiosk to reload on a
     schedule.
-  - A panel says "unavailable": check the SYSTEM STATUS panel, then your
+  - A panel says "unavailable": check the LIVE BRIEF bar at the bottom, then your
     Wi-Fi and any DNS filtering.
 
 
@@ -256,6 +256,13 @@ item below.
      smallest allowed scale.
      Layout:  landscape shows the four panes in a 2 x 2 grid; portrait stacks
      them in one column.
+     Scrolling:  if text does not fit (for example a larger font set in
+     Fully Kiosk, or several lines with long delay descriptions), the Tube,
+     Loughton and Stratford > Shenfield panes scroll with a finger swipe. The
+     pane title stays put, a fade at the bottom edge shows there is more
+     below, and each pane returns to the top 60 seconds after it was last
+     touched (C.scrollResetMs, search for:  scrollResetMs ). The rain radar
+     pane does not scroll.
      Not scaled: the text drawn on the rain radar map (range ring labels and
      credit line) keeps a fixed size.
 
